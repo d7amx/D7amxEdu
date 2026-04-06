@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>d7amxEdu | Premium 3D Educational Platform</title>
+    <meta name="description" content="d7amxEdu is a futuristic, high-end 3D educational platform featuring a sleek SaaS design, glassmorphism UI, and deep dark mode aesthetics.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@400;500;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <!-- Ambient Glow Backgrounds -->
+    <div class="ambient-bg">
+        <div class="glow-orb glow-orb-1"></div>
+        <div class="glow-orb glow-orb-2"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-brand brand" onclick="navigate('home')">d7amxEdu</div>
+        <div class="nav-links">
+            <a href="#" onclick="navigate('home')" id="nav-home" class="active">Home</a>
+            <a href="#" onclick="navigate('dashboard')" id="nav-dashboard">Dashboard</a>
+            <a href="#" onclick="navigate('learning')" id="nav-learning">Learn</a>
+            <a href="#" class="glass-btn" style="padding: 8px 20px" onclick="navigate('auth')">Sign In</a>
+        </div>
+    </nav>
+
+    <!-- Homepage View -->
+    <div id="view-home" class="view active">
+        <!-- 3D Parallax Container -->
+        <div class="parallax-wrapper">
+            <div class="parallax-bg-text">LEARN</div>
+            <div class="parallax-bg-text outline">FUTURE</div>
+            <div class="scroll-shape shape-1"></div>
+            <div class="scroll-shape shape-2"></div>
+        </div>
+
+        <section class="hero scene-3d">
+            <div class="hero-split">
+                <div class="hero-content-3d">
+                    <h1 class="animate-stagger-1">The Future of <span class="glow-text">Learning</span><br>is Here</h1>
+                    <p class="animate-stagger-2">Immerse yourself in a premium educational experience designed for the modern mind. Interactive, beautiful, and hyper-efficient.</p>
+                    <div class="hero-ctas animate-stagger-3">
+                        <a href="#" class="glass-btn primary" onclick="navigate('auth')">Get Started <i data-lucide="arrow-right"></i></a>
+                        <a href="#" class="glass-btn" onclick="navigate('dashboard')">Explore Platform</a>
+                    </div>
+                </div>
+                <div class="hero-3d-art animate-stagger-4">
+                    <div class="geometric-shape shape-cube" id="hero-cube">
+                        <div class="face front"></div>
+                        <div class="face back"></div>
+                        <div class="face right"></div>
+                        <div class="face left"></div>
+                        <div class="face top"></div>
+                        <div class="face bottom"></div>
+                    </div>
+                    <div class="geometric-shape shape-ring" id="hero-ring"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="features-section scene-3d">
+            <div class="section-header">
+                <h2>Why d7amxEdu?</h2>
+                <p style="color: var(--text-muted)">Unparalleled features crafted for excellence.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card glass tilt-card">
+                    <div class="feature-icon-wrapper"><i data-lucide="brain-circuit"></i></div>
+                    <h3>AI Recommendations</h3>
+                    <p>Smart algorithms that adapt to your learning pace and suggest the perfect next lesson.</p>
+                </div>
+                <div class="feature-card glass tilt-card">
+                    <div class="feature-icon-wrapper"><i data-lucide="layers"></i></div>
+                    <h3>Immersive UX</h3>
+                    <p>A beautiful, distraction-free environment utilizing glassmorphism and modern design principles.</p>
+                </div>
+                <div class="feature-card glass tilt-card">
+                    <div class="feature-icon-wrapper"><i data-lucide="zap"></i></div>
+                    <h3>Lightning Fast</h3>
+                    <p>Optimized for rapid loading, ensuring your educational content is delivered instantaneously.</p>
+                </div>
+            </div>
+        </section>
+
+
+        <footer>
+            <div class="footer-gradient-line"></div>
+            <div class="footer-content">
+                <div class="brand" style="font-size: 1.5rem">d7amxEdu</div>
+                <div class="nav-links">
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms</a>
+                    <a href="#">Support</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 d7amxEdu Platform. All rights reserved.
+            </div>
+        </footer>
+    </div>
+
+    <!-- Auth View -->
+    <div id="view-auth" class="view">
+        <div class="auth-container">
+            <div class="auth-split glass">
+                <div class="auth-art">
+                    <div class="abstract-sphere"></div>
+                </div>
+                <div class="auth-form-wrapper">
+                    <h2 id="auth-title">Welcome Back</h2>
+                    <p id="auth-desc">Log in to continue your learning journey.</p>
+                    
+                    <div class="form-group" id="name-group" style="display: none;">
+                        <label>Full Name</label>
+                        <input type="text" id="auth-name" placeholder="John Doe">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Email Address</label>
+                        <input type="email" id="auth-email" placeholder="you@example.com">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Password</label>
+                        <input type="password" id="auth-password" placeholder="••••••••">
+                    </div>
+                    
+                    <div id="auth-error" style="color: #ff4757; margin-bottom: 10px; font-size: 0.9rem; display: none;"></div>
+                    
+                    <button class="glass-btn primary" style="width: 100%; margin-top: 10px; font-size: 1.1rem; padding: 15px;" id="auth-submit-btn" onclick="handleAuthSubmit()">Sign In</button>
+                    
+                    <div class="auth-toggle">
+                        <span id="auth-switch-text">Don't have an account?</span> 
+                        <a href="#" onclick="toggleAuthMode()">Sign Up</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Dashboard View -->
+    <div id="view-dashboard" class="view">
+        <div class="dashboard-layout">
+            <aside class="sidebar glass">
+                <a href="#" class="sidebar-item active"><i data-lucide="layout-dashboard"></i> Overview</a>
+                <a href="#" class="sidebar-item"><i data-lucide="book-open"></i> My Courses</a>
+                <a href="#" class="sidebar-item"><i data-lucide="folder"></i> Files</a>
+                <a href="#" class="sidebar-item"><i data-lucide="settings"></i> Settings</a>
+                <a href="#" class="sidebar-item" onclick="logout()" style="margin-top: 10px; color: #ff4757;"><i data-lucide="log-out"></i> Sign Out</a>
+                
+                <div class="user-profile-sm">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2'/%3E%3Ccircle cx='12' cy='7' r='4'/%3E%3C/svg%3E" alt="User">
+                    <div>
+                        <div style="font-weight: 500">Loading User...</div>
+                        <div style="font-size: 0.8rem; color: var(--text-muted)">Member</div>
+                    </div>
+                </div>
+            </aside>
+            
+            <main class="dashboard-main">
+                <div class="top-search">
+                    <h2 class="brand" style="font-size: 2rem">Dashboard</h2>
+                    <div class="search-input">
+                        <i data-lucide="search"></i>
+                        <input type="text" placeholder="Search courses, files, lessons...">
+                    </div>
+                </div>
+                
+                <!-- AI Placeholder Structure -->
+                <div class="ai-recommendation-banner glass" style="display: flex; justify-content: space-between; align-items: center; padding: 20px 30px; background: linear-gradient(90deg, rgba(139, 92, 246, 0.1), rgba(56, 189, 248, 0.1)); border-color: rgba(139, 92, 246, 0.3);">
+                    <div style="display: flex; gap: 15px; align-items: center;">
+                        <div style="width: 40px; height: 40px; border-radius: 10px; background: rgba(139, 92, 246, 0.2); display: flex; align-items: center; justify-content: center;">
+                            <i data-lucide="sparkles" style="color: var(--accent-purple);"></i>
+                        </div>
+                        <div>
+                            <h4 style="margin-bottom: 5px;">AI Suggestion: Master React Hooks</h4>
+                            <p style="color: var(--text-muted); font-size: 0.9rem; margin: 0;">Based on your recent activity in Advanced Patterns.</p>
+                        </div>
+                    </div>
+                    <button class="glass-btn primary" style="padding: 8px 20px; font-size: 0.9rem;">Start Lesson</button>
+                </div>
+                
+                <div class="upload-zone" id="drop-zone">
+                    <i data-lucide="upload-cloud"></i>
+                    <h3>Drag & Drop Files Here</h3>
+                    <p style="color: var(--text-muted); margin-top: 10px;">Support for PDF, MP4, and images.</p>
+                </div>
+
+                <div>
+                    <h3 style="margin-bottom: 20px; font-family: 'Outfit'">Recent Courses</h3>
+                    <div class="course-grid" id="course-list">
+                        <!-- Fetched from backend dynamically -->
+                    </div>
+                </div>
+
+                <div style="margin-top: 30px;">
+                    <h3 style="margin-bottom: 20px; font-family: 'Outfit'">Your Files</h3>
+                    <div class="course-grid" id="file-list">
+                        <p style="color:var(--text-muted)">No files uploaded yet.</p>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <!-- Learning Experience View -->
+    <div id="view-learning" class="view">
+        <div class="learning-layout">
+            <main class="learning-main">
+                <div class="video-player-container glass">
+                    <div class="play-btn">
+                        <i data-lucide="play"></i>
+                    </div>
+                    <div style="position: absolute; bottom: 20px; left: 20px; font-family: 'Outfit'; font-size: 1.5rem;">
+                        1. Introduction to Advanced Patterns
+                    </div>
+                </div>
+                
+                <div class="glass" style="padding: 30px;">
+                    <h2 style="margin-bottom: 15px">About this lesson</h2>
+                    <p style="color: var(--text-muted); line-height: 1.7">
+                        Dive deep into the core concepts that define modern, high-performance web applications. In this video, we'll cover the fundamental theories before moving onto applied coding exercises in the next modules.
+                    </p>
+                    
+                    <div class="lesson-navigation" style="margin-top: 30px;">
+                        <button class="glass-btn"><i data-lucide="chevron-left"></i> Previous</button>
+                        <button class="glass-btn primary">Next Lesson <i data-lucide="chevron-right"></i></button>
+                    </div>
+                </div>
+            </main>
+            
+            <aside class="learning-sidebar">
+                <div class="glass resources-panel">
+                    <h3 style="margin-bottom: 20px; border-bottom: 1px solid var(--glass-border); padding-bottom: 15px;">Course Content</h3>
+                    
+                    <div class="resource-item" style="background: rgba(255,255,255,0.05); border-radius: 10px;">
+                        <div class="resource-info">
+                            <i data-lucide="play-circle" style="color: var(--accent-blue)"></i>
+                            <span style="font-weight: 500">1. Introduction</span>
+                        </div>
+                        <span style="color: var(--text-muted); font-size: 0.8rem">12:45</span>
+                    </div>
+                    
+                    <div class="resource-item">
+                        <div class="resource-info">
+                            <i data-lucide="play-circle" style="color: var(--text-muted)"></i>
+                            <span style="color: var(--text-muted)">2. Component State</span>
+                        </div>
+                        <span style="color: var(--text-muted); font-size: 0.8rem">18:20</span>
+                    </div>
+                    
+                    <div class="resource-item">
+                        <div class="resource-info">
+                            <i data-lucide="play-circle" style="color: var(--text-muted)"></i>
+                            <span style="color: var(--text-muted)">3. Custom Hooks</span>
+                        </div>
+                        <span style="color: var(--text-muted); font-size: 0.8rem">22:10</span>
+                    </div>
+                </div>
+                
+                <div class="glass resources-panel" style="flex: 0">
+                    <h3 style="margin-bottom: 20px;">Downloads</h3>
+                    <div class="resource-item">
+                        <div class="resource-info">
+                            <i data-lucide="file-text" style="color: var(--accent-purple)"></i>
+                            <span>Slides.pdf</span>
+                        </div>
+                        <i data-lucide="download" style="color: var(--text-muted); cursor: pointer"></i>
+                    </div>
+                    <div class="resource-item">
+                        <div class="resource-info">
+                            <i data-lucide="github" style="color: white"></i>
+                            <span>Source Code</span>
+                        </div>
+                        <i data-lucide="external-link" style="color: var(--text-muted); cursor: pointer"></i>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <script type="module" src="./script.js"></script>
+</body>
+</html>
