@@ -1,0 +1,30 @@
+# Jekyll Configuration
+
+# Title of your site
+title: My Awesome Site
+
+# Description of your site
+description: This is my awesome site.
+
+# Base URL
+baseurl: ""
+
+# Author information
+author:
+  name: Your Name
+  email: email@example.com
+
+# Build Settings
+markdown: kramdown
+
+# Exclude files from being processed
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules/
+
+# Social media links
+social:
+  twitter: "your_twitter_handle"
+  github: "your_github_username"
